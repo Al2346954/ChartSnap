@@ -1,0 +1,2 @@
+# ChartSnap
+Your trading, explained
